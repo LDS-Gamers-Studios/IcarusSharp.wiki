@@ -1,4 +1,3 @@
-# Icarus 6 Contribution Guide
 Hello! If you're here, you may be interested in contributing to the development of Icarus, the LDSG Discord Bot.
 
 This guide aims to provide you with the knowledge required to get started.  
