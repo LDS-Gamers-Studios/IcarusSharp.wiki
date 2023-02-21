@@ -33,6 +33,6 @@ When you want to work on a new issue, you'll create the related git flow branch 
         * `guild` - Your test server id
         * `webhook` - The webhook URL the bot will use for errors. Keep this private as it may leak tokens, webhook urls, or other unknowns
     * `sql`
-        * `host`/`port`/`username`/`password`/`database` - Basic MySQL connection information for the server you setup in step 1
+        * `host`/`port`/`username`/`password`/`database` - Basic MySQL connection information for the server you setup
 4. Open the project in your IDE by loading `/Icarus.sln`.
 5. Congratulations! You should be fully setup and ready to begin development.
