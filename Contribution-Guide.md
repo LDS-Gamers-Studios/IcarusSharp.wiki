@@ -14,15 +14,15 @@ _**If you're going to begin building a feature or helping with an issue on Icaru
 ## Prerequisites
 * A basic understanding of C# development. Note that if you come from a Node.js/discord.js background, this will be easy to pick up.
 * A basic understanding of Discord bots.
-* A basic understanding of git. Commits, Pull Requests, Merging, and Issues.
+* A basic understanding of git; Branches, Commits, Pull Requests, Merging, and Issues.
 * An IDE. [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) is recommended (This is the only IDE GuyInGrey is familiar with), but Visual Studio Code should also be compatible.
 * A [MySQL 8](https://dev.mysql.com/downloads/mysql/) server. To match perfect compatibility, 8.0.32 is recommended.
 
 ## Repository Workflow
-Within the repository, the `master` branch is the branch that reflects what is currently deployed in production and running on LDSG.  
-Anything that's ready to be deployed will live on the `develop` branch.  
-Any active development will live on branches from `develop`, such as `feature-foobar` or `buxfix-xyz`.  
-When you want to work on a new issue, you'll create the related git flow branch based on `develop`, push to it as you work, then create a PR into the `develop` branch which will be reviewed.
+Within the repository, the `production` branch is the branch that reflects what is currently deployed in production and running on LDSG.  
+Anything that's ready to be deployed will live on the `master` branch.  
+Any active development will live on branches from `master`, such as `feature-foobar` or `buxfix-xyz`.  
+When you want to work on a new issue, you'll create the related git flow branch based on `master`, push to your new branch as you work, then create a PR back into the `master` branch which will be reviewed.
 
 ## Setup (Est. 10-15 minutes after needed installations)
 1. Create your Discord Bot account ([https://discord.com/developers/applications](https://discord.com/developers/applications))
