@@ -18,8 +18,14 @@ _**If you're going to begin building a feature or helping with an issue on Icaru
 * An IDE. [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) is recommended (This is the only IDE GuyInGrey is familiar with), but Visual Studio Code should also be compatible.
 * A [MySQL 8](https://dev.mysql.com/downloads/mysql/) server. To match perfect compatibility, 8.0.32 is recommended.
 
+## Repository Workflow
+Within the repository, the `master` branch is the branch that reflects what is currently deployed in production and running on LDSG.  
+Anything that's ready to be deployed will live on the `develop` branch.  
+Any active development will live on branches from `develop`, such as `feature-foobar` or `buxfix-xyz`.  
+When you want to work on a new issue, you'll create the related git flow branch based on `develop`, push to it as you work, then create a PR into the `develop` branch which will be reviewed.
+
 ## Setup (Est. 10-15 minutes after needed installations)
-1. Clone the repository.
+1. Clone the repository. The branch you clone depends on what you're doing.
 2. Copy `/Icarus/config-example.json` as `/Icarus/config.json`
 3. Fill in `config.json` will the needed values.
     * `discord`
