@@ -50,6 +50,7 @@ When you want to work on a new issue, you'll create the related git flow branch 
         * `database` - The bot will create this DB if it doesn't already exist. Naming it "icarus" works.
         * `autoMigrate` - Recommended true for development environment. This can occasionally lead to data loss and as such it isn't used in production, but will save you time when pulling new commits from other users modifying the model classes and creating DB migrations.
 6. Open the project in your IDE by loading `/Icarus.sln`.
+7. Build and run the project. In the console log, there will be a line similar to `Now listening on: https://localhost:7237`. Take the last part of it (e.g. `https://localhost:7237`) and append `/signin-discord` (e.g. `https://localhost:7237/signin-discord`). Add this to your Discord Application oauth redirect list.
 7. Congratulations! You should be fully setup and ready to begin development.
 
 ## Notes
