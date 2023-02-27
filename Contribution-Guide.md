@@ -51,3 +51,10 @@ When you want to work on a new issue, you'll create the related git flow branch 
         * `autoMigrate` - Recommended true for development environment. This can occasionally lead to data loss and as such it isn't used in production, but will save you time when pulling new commits from other users modifying the model classes and creating DB migrations.
 6. Open the project in your IDE by loading `/Icarus.sln`.
 7. Congratulations! You should be fully setup and ready to begin development.
+
+## Notes
+* When you need changes made to models/db structure, contact GuyInGrey to create and push those changes to Master. Migrations are a pain to diff/merge when multiple people are making them, so keeping one source of truth/one line for the DB structure is best.
+* Adding a `ServerSettingRequired` attribute anywhere lets that setting be configurable and accessible via the site as well as `ServerSettingExtensions.Get...`
+* For organization, each module is a collection of partial classes, dividing commands and events that are in a single class into separate files.
+* Anytime you're making an embed to respond to the user, use some form of the IcarusEmbed extension methods. This comes prebuilt with a standard for footer, timestamp, color, and author, and pulls the footer from the config file.
+* For website modifications, reach out to GuyInGrey.
