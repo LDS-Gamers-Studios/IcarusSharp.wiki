@@ -54,6 +54,7 @@ When you want to work on a new issue, you'll create the related git flow branch 
 7. Congratulations! You should be fully setup and ready to begin development.
 
 ## Notes
+* To open the site, access the https link provided in the console (e.g. `https://localhost:7237`)
 * When you need changes made to models/db structure, contact GuyInGrey to create and push those changes to Master. Migrations are a pain to diff/merge when multiple people are making them, so keeping one source of truth/one line for the DB structure is best.
 * Adding a `ServerSettingRequired` attribute anywhere lets that setting be configurable and accessible via the site as well as `ServerSettingExtensions.Get...`
 * For organization, each module is a collection of partial class files. Each class has a near-empty header file for the attributes and constructor.
