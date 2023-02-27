@@ -55,6 +55,6 @@ When you want to work on a new issue, you'll create the related git flow branch 
 ## Notes
 * When you need changes made to models/db structure, contact GuyInGrey to create and push those changes to Master. Migrations are a pain to diff/merge when multiple people are making them, so keeping one source of truth/one line for the DB structure is best.
 * Adding a `ServerSettingRequired` attribute anywhere lets that setting be configurable and accessible via the site as well as `ServerSettingExtensions.Get...`
-* For organization, each module is a collection of partial classes, dividing commands and events that are in a single class into separate files.
+* For organization, each module is a collection of partial class files. Each class has a near-empty header file for the attributes and constructor.
 * Anytime you're making an embed to respond to the user, use some form of the IcarusEmbed extension methods. This comes prebuilt with a standard for footer, timestamp, color, and author, and pulls the footer from the config file.
 * For website modifications, reach out to GuyInGrey.
